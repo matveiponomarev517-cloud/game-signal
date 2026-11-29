@@ -11,7 +11,8 @@
   "steam:1808500",
   "steam:668580",
   "steam:1222140",
-  "steam:72176"
+  "steam:72176",
+  "https://www.igromania.ru/news/170302/fanat-gta-6-zarabotal-mificheskoe-dostizhenie-na-xbox-za-9-dnej/"
  ],
  "log": [
   {
@@ -111,15 +112,29 @@
    "t": "Опрос: Во что играете на выходных?",
    "u": "",
    "k": "poll"
+  },
+  {
+   "d": "2026-11-29",
+   "ts": "2026-11-29T18:43:30.124908+03:00",
+   "t": "Кто-то уже выбил «платину» в GTA 6?",
+   "u": "https://www.igromania.ru/news/170302/fanat-gta-6-zarabotal-mificheskoe-dostizhenie-na-xbox-za-9-dnej/",
+   "k": "news"
   }
  ],
- "count": 14,
+ "count": 15,
  "meta": {
   "fail": "2026-11-22T16:57:02.440978+03:00",
   "report": "2026-11-22",
-  "qday": "2026-11-28",
-  "dead": [],
-  "calls": 3,
-  "alive": "2026-11-29 01"
+  "qday": "2026-11-29",
+  "dead": [
+   "gemini-2.5-flash",
+   "gemini-3.5-flash",
+   "gemini-3.5-flash-lite",
+   "gemini-3.6-flash",
+   "gemini-3.7-flash",
+   "gemini-3.8-flash"
+  ],
+  "calls": 2,
+  "alive": "2026-11-29 18"
  }
 }
