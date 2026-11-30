@@ -12,7 +12,8 @@
   "steam:668580",
   "steam:1222140",
   "steam:72176",
-  "https://www.igromania.ru/news/170302/fanat-gta-6-zarabotal-mificheskoe-dostizhenie-na-xbox-za-9-dnej/"
+  "https://www.igromania.ru/news/170302/fanat-gta-6-zarabotal-mificheskoe-dostizhenie-na-xbox-za-9-dnej/",
+  "free:3331"
  ],
  "log": [
   {
@@ -119,22 +120,22 @@
    "t": "Кто-то уже выбил «платину» в GTA 6?",
    "u": "https://www.igromania.ru/news/170302/fanat-gta-6-zarabotal-mificheskoe-dostizhenie-na-xbox-za-9-dnej/",
    "k": "news"
+  },
+  {
+   "d": "2026-11-30",
+   "ts": "2026-11-30T22:31:25.270178+03:00",
+   "t": "Бесплатно: Last Room (IndieGala) Giveaway",
+   "u": "https://www.gamerpower.com/open/last-room-pc-giveaway",
+   "k": "free"
   }
  ],
- "count": 15,
+ "count": 16,
  "meta": {
   "fail": "2026-11-22T16:57:02.440978+03:00",
   "report": "2026-11-22",
-  "qday": "2026-11-29",
-  "dead": [
-   "gemini-2.5-flash",
-   "gemini-3.5-flash",
-   "gemini-3.5-flash-lite",
-   "gemini-3.6-flash",
-   "gemini-3.7-flash",
-   "gemini-3.8-flash"
-  ],
-  "calls": 2,
-  "alive": "2026-11-30 01"
+  "qday": "2026-11-30",
+  "dead": [],
+  "calls": 3,
+  "alive": "2026-11-30 22"
  }
 }
