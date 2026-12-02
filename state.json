@@ -15,7 +15,8 @@
   "https://www.igromania.ru/news/170302/fanat-gta-6-zarabotal-mificheskoe-dostizhenie-na-xbox-za-9-dnej/",
   "free:3331",
   "steam:1332010",
-  "steam:2904000"
+  "steam:2904000",
+  "steam:4000"
  ],
  "log": [
   {
@@ -143,15 +144,22 @@
    "t": "The Spell Brigade",
    "u": "https://store.steampowered.com/app/2904000",
    "k": "gem"
+  },
+  {
+   "d": "2026-12-02",
+   "ts": "2026-12-02T10:22:36.697273+03:00",
+   "t": "Проекту скоро двадцать лет, а он снова в топе продаж",
+   "u": "https://store.steampowered.com/app/4000",
+   "k": "gem"
   }
  ],
- "count": 18,
+ "count": 19,
  "meta": {
   "fail": "2026-11-22T16:57:02.440978+03:00",
   "report": "2026-11-22",
   "qday": "2026-12-01",
   "dead": [],
-  "calls": 3,
-  "alive": "2026-12-02 06"
+  "calls": 8,
+  "alive": "2026-12-02 10"
  }
 }
