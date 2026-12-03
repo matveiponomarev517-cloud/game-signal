@@ -16,7 +16,8 @@
   "free:3331",
   "steam:1332010",
   "steam:2904000",
-  "steam:4000"
+  "steam:4000",
+  "https://www.igromania.ru/news/170405/sozdateli-lords-of-the-fallen-2-obeschayut-gejmeram-maksimalno-realistichnyih-npc/"
  ],
  "log": [
   {
@@ -151,15 +152,22 @@
    "t": "Проекту скоро двадцать лет, а он снова в топе продаж",
    "u": "https://store.steampowered.com/app/4000",
    "k": "gem"
+  },
+  {
+   "d": "2026-12-03",
+   "ts": "2026-12-03T10:51:20.741785+03:00",
+   "t": "Разработчики Lords of the Fallen 2 обещают предельно реалистичных NPC",
+   "u": "https://www.igromania.ru/news/170405/sozdateli-lords-of-the-fallen-2-obeschayut-gejmeram-maksimalno-realistichnyih-npc/",
+   "k": "longread"
   }
  ],
- "count": 19,
+ "count": 20,
  "meta": {
   "fail": "2026-11-22T16:57:02.440978+03:00",
   "report": "2026-11-22",
-  "qday": "2026-12-01",
+  "qday": "2026-12-02",
   "dead": [],
-  "calls": 8,
-  "alive": "2026-12-02 10"
+  "calls": 2,
+  "alive": "2026-12-03 10"
  }
 }
