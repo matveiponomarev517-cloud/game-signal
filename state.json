@@ -17,7 +17,8 @@
   "steam:1332010",
   "steam:2904000",
   "steam:4000",
-  "https://www.igromania.ru/news/170405/sozdateli-lords-of-the-fallen-2-obeschayut-gejmeram-maksimalno-realistichnyih-npc/"
+  "https://www.igromania.ru/news/170405/sozdateli-lords-of-the-fallen-2-obeschayut-gejmeram-maksimalno-realistichnyih-npc/",
+  "https://www.igromania.ru/news/170440/dopolnenie-dlya-cronos-the-new-dawn-sozdatelej-remejka-silent-hill-2-pohvalili-i-porugali/"
  ],
  "log": [
   {
@@ -166,15 +167,29 @@
    "t": "Опрос: Во что играете на выходных?",
    "u": "",
    "k": "poll"
+  },
+  {
+   "d": "2026-12-04",
+   "ts": "2026-12-04T19:06:20.142070+03:00",
+   "t": "Bloober Team не стали делать паузу после ремейка Silent Hill 2",
+   "u": "https://www.igromania.ru/news/170440/dopolnenie-dlya-cronos-the-new-dawn-sozdatelej-remejka-silent-hill-2-pohvalili-i-porugali/",
+   "k": "news"
   }
  ],
- "count": 21,
+ "count": 22,
  "meta": {
   "fail": "2026-11-22T16:57:02.440978+03:00",
   "report": "2026-11-22",
-  "qday": "2026-12-03",
-  "dead": [],
-  "calls": 3,
-  "alive": "2026-12-04 10"
+  "qday": "2026-12-04",
+  "dead": [
+   "gemini-2.5-flash",
+   "gemini-3.5-flash",
+   "gemini-3.5-flash-lite",
+   "gemini-3.6-flash",
+   "gemini-3.7-flash",
+   "gemini-3.8-flash"
+  ],
+  "calls": 2,
+  "alive": "2026-12-04 19"
  }
 }
