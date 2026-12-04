@@ -159,15 +159,22 @@
    "t": "Разработчики Lords of the Fallen 2 обещают предельно реалистичных NPC",
    "u": "https://www.igromania.ru/news/170405/sozdateli-lords-of-the-fallen-2-obeschayut-gejmeram-maksimalno-realistichnyih-npc/",
    "k": "longread"
+  },
+  {
+   "d": "2026-12-04",
+   "ts": "2026-12-04T09:53:53.210558+03:00",
+   "t": "Опрос: Во что играете на выходных?",
+   "u": "",
+   "k": "poll"
   }
  ],
- "count": 20,
+ "count": 21,
  "meta": {
   "fail": "2026-11-22T16:57:02.440978+03:00",
   "report": "2026-11-22",
   "qday": "2026-12-03",
   "dead": [],
-  "calls": 0,
-  "alive": "2026-12-03 12"
+  "calls": 3,
+  "alive": "2026-12-04 09"
  }
 }
