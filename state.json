@@ -21,7 +21,8 @@
   "https://www.igromania.ru/news/170440/dopolnenie-dlya-cronos-the-new-dawn-sozdatelej-remejka-silent-hill-2-pohvalili-i-porugali/",
   "free:3334",
   "steam:221100",
-  "steam:252490"
+  "steam:252490",
+  "https://www.pcgamer.com/games/fps/hell-let-loose-vietnam-gets-a-2-0-update-with-new-guns-a-new-map-and-new-weather-to-make-its-large-scale-warfare-harder-than-ever-before/"
  ],
  "log": [
   {
@@ -198,15 +199,29 @@
    "t": "Rust",
    "u": "https://store.steampowered.com/app/252490",
    "k": "gem"
+  },
+  {
+   "d": "2026-12-07",
+   "ts": "2026-12-07T22:55:50.533546+03:00",
+   "t": "Hell Let Loose: Vietnam обновили до версии 2.0",
+   "u": "https://www.pcgamer.com/games/fps/hell-let-loose-vietnam-gets-a-2-0-update-with-new-guns-a-new-map-and-new-weather-to-make-its-large-scale-warfare-harder-than-ever-before/",
+   "k": "news"
   }
  ],
- "count": 25,
+ "count": 26,
  "meta": {
   "fail": "2026-11-22T16:57:02.440978+03:00",
   "report": "2026-11-22",
-  "qday": "2026-12-06",
-  "dead": [],
-  "calls": 3,
-  "alive": "2026-12-07 01"
+  "qday": "2026-12-07",
+  "dead": [
+   "gemini-2.5-flash",
+   "gemini-3.5-flash",
+   "gemini-3.5-flash-lite",
+   "gemini-3.6-flash",
+   "gemini-3.7-flash",
+   "gemini-3.8-flash"
+  ],
+  "calls": 2,
+  "alive": "2026-12-07 22"
  }
 }
