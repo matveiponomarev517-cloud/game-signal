@@ -22,7 +22,8 @@
   "free:3334",
   "steam:221100",
   "steam:252490",
-  "https://www.pcgamer.com/games/fps/hell-let-loose-vietnam-gets-a-2-0-update-with-new-guns-a-new-map-and-new-weather-to-make-its-large-scale-warfare-harder-than-ever-before/"
+  "https://www.pcgamer.com/games/fps/hell-let-loose-vietnam-gets-a-2-0-update-with-new-guns-a-new-map-and-new-weather-to-make-its-large-scale-warfare-harder-than-ever-before/",
+  "steam:1167630"
  ],
  "log": [
   {
@@ -206,22 +207,24 @@
    "t": "Hell Let Loose: Vietnam обновили до версии 2.0",
    "u": "https://www.pcgamer.com/games/fps/hell-let-loose-vietnam-gets-a-2-0-update-with-new-guns-a-new-map-and-new-weather-to-make-its-large-scale-warfare-harder-than-ever-before/",
    "k": "news"
+  },
+  {
+   "d": "2026-12-08",
+   "ts": "2026-12-08T21:47:42.894291+03:00",
+   "t": "Разрушай всё вокруг: почему сейчас лучший момент для Teardown",
+   "u": "https://store.steampowered.com/app/1167630",
+   "k": "longread"
   }
  ],
- "count": 26,
+ "count": 27,
  "meta": {
   "fail": "2026-11-22T16:57:02.440978+03:00",
   "report": "2026-11-22",
-  "qday": "2026-12-07",
+  "qday": "2026-12-08",
   "dead": [
-   "gemini-2.5-flash",
-   "gemini-3.5-flash",
-   "gemini-3.5-flash-lite",
-   "gemini-3.6-flash",
-   "gemini-3.7-flash",
-   "gemini-3.8-flash"
+   "gemini-2.5-flash"
   ],
-  "calls": 2,
-  "alive": "2026-12-07 23"
+  "calls": 1,
+  "alive": "2026-12-08 21"
  }
 }
