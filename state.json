@@ -23,7 +23,8 @@
   "steam:221100",
   "steam:252490",
   "https://www.pcgamer.com/games/fps/hell-let-loose-vietnam-gets-a-2-0-update-with-new-guns-a-new-map-and-new-weather-to-make-its-large-scale-warfare-harder-than-ever-before/",
-  "steam:1167630"
+  "steam:1167630",
+  "https://stopgame.ru/newsdata/73923/remeyk_gotiki_kupili_svyshe_milliona_raz"
  ],
  "log": [
   {
@@ -221,16 +222,30 @@
    "t": "Опрос: Во что из недавнего на канале тянет залипнуть больше всего?",
    "u": "",
    "k": "poll"
+  },
+  {
+   "d": "2026-12-16",
+   "ts": "2026-12-16T20:24:59.974740+03:00",
+   "t": "Миллион проданных копий ремейка Gothic — это мощный сигнал",
+   "u": "https://stopgame.ru/newsdata/73923/remeyk_gotiki_kupili_svyshe_milliona_raz",
+   "k": "news"
   }
  ],
- "count": 28,
+ "count": 29,
  "meta": {
   "fail": "2026-11-22T16:57:02.440978+03:00",
   "report": "2026-11-22",
-  "qday": "2026-12-15",
-  "dead": [],
-  "calls": 0,
-  "alive": "2026-12-16 05",
+  "qday": "2026-12-16",
+  "dead": [
+   "gemini-2.5-flash",
+   "gemini-3.5-flash",
+   "gemini-3.5-flash-lite",
+   "gemini-3.6-flash",
+   "gemini-3.7-flash",
+   "gemini-3.8-flash"
+  ],
+  "calls": 2,
+  "alive": "2026-12-16 20",
   "silence": "2026-12-16T05:29:00.672018+03:00"
  }
 }
