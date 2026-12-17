@@ -27,7 +27,8 @@
   "https://stopgame.ru/newsdata/73923/remeyk_gotiki_kupili_svyshe_milliona_raz",
   "free:3340",
   "steam:261550",
-  "steam:2826540"
+  "steam:2826540",
+  "steam:1149460"
  ],
  "log": [
   {
@@ -253,16 +254,23 @@
    "t": "Invaders Tower Defense Online",
    "u": "https://store.steampowered.com/app/2826540",
    "k": "gem"
+  },
+  {
+   "d": "2026-12-17",
+   "ts": "2026-12-17T22:10:17.449333+03:00",
+   "t": "ICARUS",
+   "u": "https://store.steampowered.com/app/1149460",
+   "k": "gem"
   }
  ],
- "count": 32,
+ "count": 33,
  "meta": {
   "fail": "2026-11-22T16:57:02.440978+03:00",
   "report": "2026-11-22",
   "qday": "2026-12-17",
   "dead": [],
-  "calls": 9,
-  "alive": "2026-12-17 21",
+  "calls": 15,
+  "alive": "2026-12-17 22",
   "silence": "2026-12-16T05:29:00.672018+03:00"
  }
 }
