@@ -25,7 +25,8 @@
   "https://www.pcgamer.com/games/fps/hell-let-loose-vietnam-gets-a-2-0-update-with-new-guns-a-new-map-and-new-weather-to-make-its-large-scale-warfare-harder-than-ever-before/",
   "steam:1167630",
   "https://stopgame.ru/newsdata/73923/remeyk_gotiki_kupili_svyshe_milliona_raz",
-  "free:3340"
+  "free:3340",
+  "steam:261550"
  ],
  "log": [
   {
@@ -237,15 +238,22 @@
    "t": "Бесплатно: ANCIENT EVIL (IndieGala) Giveaway",
    "u": "https://www.gamerpower.com/open/ancient-evil-pc-giveaway",
    "k": "free"
+  },
+  {
+   "d": "2026-12-17",
+   "ts": "2026-12-17T16:52:33.303851+03:00",
+   "t": "Mount & Blade II: Bannerlord",
+   "u": "https://store.steampowered.com/app/261550",
+   "k": "gem"
   }
  ],
- "count": 30,
+ "count": 31,
  "meta": {
   "fail": "2026-11-22T16:57:02.440978+03:00",
   "report": "2026-11-22",
   "qday": "2026-12-17",
   "dead": [],
-  "calls": 3,
+  "calls": 6,
   "alive": "2026-12-17 16",
   "silence": "2026-12-16T05:29:00.672018+03:00"
  }
