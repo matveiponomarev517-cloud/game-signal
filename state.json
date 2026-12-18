@@ -29,7 +29,8 @@
   "steam:261550",
   "steam:2826540",
   "steam:1149460",
-  "steam:433340"
+  "steam:433340",
+  "https://stopgame.ru/newsdata/73957/io_interactive_gotovit_sikvel_007_first_light"
  ],
  "log": [
   {
@@ -276,16 +277,23 @@
    "t": "Опрос: Сколько вы готовы платить за игру?",
    "u": "",
    "k": "poll"
+  },
+  {
+   "d": "2026-12-18",
+   "ts": "2026-12-18T21:14:37.971516+03:00",
+   "t": "Агент 007 никуда не уходит: IO Interactive уже готовит продолжение",
+   "u": "https://stopgame.ru/newsdata/73957/io_interactive_gotovit_sikvel_007_first_light",
+   "k": "news"
   }
  ],
- "count": 35,
+ "count": 36,
  "meta": {
   "fail": "2026-11-22T16:57:02.440978+03:00",
   "report": "2026-11-22",
   "qday": "2026-12-18",
   "dead": [],
-  "calls": 9,
-  "alive": "2026-12-18 16",
+  "calls": 13,
+  "alive": "2026-12-18 21",
   "silence": "2026-12-16T05:29:00.672018+03:00"
  }
 }
