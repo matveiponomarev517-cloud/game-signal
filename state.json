@@ -31,7 +31,8 @@
   "steam:1149460",
   "steam:433340",
   "https://stopgame.ru/newsdata/73957/io_interactive_gotovit_sikvel_007_first_light",
-  "free:2994"
+  "free:2994",
+  "steam:361420"
  ],
  "log": [
   {
@@ -292,16 +293,23 @@
    "t": "Бесплатно: Breathedge (Steam) Key Giveaway",
    "u": "https://www.gamerpower.com/open/breathedge-steam-key-giveaway",
    "k": "free"
+  },
+  {
+   "d": "2026-12-19",
+   "ts": "2026-12-19T20:23:23.751991+03:00",
+   "t": "ASTRONEER",
+   "u": "https://store.steampowered.com/app/361420",
+   "k": "gem"
   }
  ],
- "count": 37,
+ "count": 38,
  "meta": {
   "fail": "2026-11-22T16:57:02.440978+03:00",
   "report": "2026-11-22",
   "qday": "2026-12-19",
   "dead": [],
-  "calls": 3,
-  "alive": "2026-12-19 15",
+  "calls": 6,
+  "alive": "2026-12-19 20",
   "silence": "2026-12-16T05:29:00.672018+03:00"
  }
 }
