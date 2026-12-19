@@ -30,7 +30,8 @@
   "steam:2826540",
   "steam:1149460",
   "steam:433340",
-  "https://stopgame.ru/newsdata/73957/io_interactive_gotovit_sikvel_007_first_light"
+  "https://stopgame.ru/newsdata/73957/io_interactive_gotovit_sikvel_007_first_light",
+  "free:2994"
  ],
  "log": [
   {
@@ -284,16 +285,23 @@
    "t": "Агент 007 никуда не уходит: IO Interactive уже готовит продолжение",
    "u": "https://stopgame.ru/newsdata/73957/io_interactive_gotovit_sikvel_007_first_light",
    "k": "news"
+  },
+  {
+   "d": "2026-12-19",
+   "ts": "2026-12-19T15:32:20.343760+03:00",
+   "t": "Бесплатно: Breathedge (Steam) Key Giveaway",
+   "u": "https://www.gamerpower.com/open/breathedge-steam-key-giveaway",
+   "k": "free"
   }
  ],
- "count": 36,
+ "count": 37,
  "meta": {
   "fail": "2026-11-22T16:57:02.440978+03:00",
   "report": "2026-11-22",
-  "qday": "2026-12-18",
+  "qday": "2026-12-19",
   "dead": [],
-  "calls": 13,
-  "alive": "2026-12-19 01",
+  "calls": 3,
+  "alive": "2026-12-19 15",
   "silence": "2026-12-16T05:29:00.672018+03:00"
  }
 }
