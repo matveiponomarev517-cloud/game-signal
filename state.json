@@ -33,7 +33,8 @@
   "https://stopgame.ru/newsdata/73957/io_interactive_gotovit_sikvel_007_first_light",
   "free:2994",
   "steam:361420",
-  "steam:1326470"
+  "steam:1326470",
+  "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/"
  ],
  "log": [
   {
@@ -308,16 +309,30 @@
    "t": "Sons Of The Forest",
    "u": "https://store.steampowered.com/app/1326470",
    "k": "gem"
+  },
+  {
+   "d": "2026-12-20",
+   "ts": "2026-12-20T20:50:40.980865+03:00",
+   "t": "Arrowhead наконец признали, что Helldivers 2 начала трещать по швам",
+   "u": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
+   "k": "news"
   }
  ],
- "count": 39,
+ "count": 40,
  "meta": {
   "fail": "2026-11-22T16:57:02.440978+03:00",
-  "report": "2026-11-22",
+  "report": "2026-12-20",
   "qday": "2026-12-20",
-  "dead": [],
-  "calls": 3,
-  "alive": "2026-12-20 15",
+  "dead": [
+   "gemini-2.5-flash",
+   "gemini-3.5-flash",
+   "gemini-3.5-flash-lite",
+   "gemini-3.6-flash",
+   "gemini-3.7-flash",
+   "gemini-3.8-flash"
+  ],
+  "calls": 5,
+  "alive": "2026-12-20 20",
   "silence": "2026-12-16T05:29:00.672018+03:00"
  }
 }
