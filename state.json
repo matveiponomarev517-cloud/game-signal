@@ -32,7 +32,8 @@
   "steam:433340",
   "https://stopgame.ru/newsdata/73957/io_interactive_gotovit_sikvel_007_first_light",
   "free:2994",
-  "steam:361420"
+  "steam:361420",
+  "steam:1326470"
  ],
  "log": [
   {
@@ -300,16 +301,23 @@
    "t": "ASTRONEER",
    "u": "https://store.steampowered.com/app/361420",
    "k": "gem"
+  },
+  {
+   "d": "2026-12-20",
+   "ts": "2026-12-20T15:39:01.092002+03:00",
+   "t": "Sons Of The Forest",
+   "u": "https://store.steampowered.com/app/1326470",
+   "k": "gem"
   }
  ],
- "count": 38,
+ "count": 39,
  "meta": {
   "fail": "2026-11-22T16:57:02.440978+03:00",
   "report": "2026-11-22",
-  "qday": "2026-12-19",
+  "qday": "2026-12-20",
   "dead": [],
-  "calls": 6,
-  "alive": "2026-12-20 00",
+  "calls": 3,
+  "alive": "2026-12-20 15",
   "silence": "2026-12-16T05:29:00.672018+03:00"
  }
 }
