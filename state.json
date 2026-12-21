@@ -34,7 +34,8 @@
   "free:2994",
   "steam:361420",
   "steam:1326470",
-  "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/"
+  "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
+  "steam:1144200"
  ],
  "log": [
   {
@@ -316,23 +317,25 @@
    "t": "Arrowhead наконец признали, что Helldivers 2 начала трещать по швам",
    "u": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
    "k": "news"
+  },
+  {
+   "d": "2026-12-21",
+   "ts": "2026-12-21T18:50:20.169334+03:00",
+   "t": "Тактический шутер, где цена ошибки — провал",
+   "u": "https://store.steampowered.com/app/1144200",
+   "k": "gem"
   }
  ],
- "count": 40,
+ "count": 41,
  "meta": {
   "fail": "2026-11-22T16:57:02.440978+03:00",
   "report": "2026-12-20",
-  "qday": "2026-12-20",
+  "qday": "2026-12-21",
   "dead": [
-   "gemini-2.5-flash",
-   "gemini-3.5-flash",
-   "gemini-3.5-flash-lite",
-   "gemini-3.6-flash",
-   "gemini-3.7-flash",
-   "gemini-3.8-flash"
+   "gemini-2.5-flash"
   ],
-  "calls": 5,
-  "alive": "2026-12-21 00",
+  "calls": 6,
+  "alive": "2026-12-21 18",
   "silence": "2026-12-16T05:29:00.672018+03:00"
  }
 }
