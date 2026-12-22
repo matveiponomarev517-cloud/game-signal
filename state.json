@@ -35,7 +35,8 @@
   "steam:361420",
   "steam:1326470",
   "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
-  "steam:1144200"
+  "steam:1144200",
+  "https://stopgame.ru/newsdata/73972/sostoyalsya_reliz_mobilnyh_versiy_restory"
  ],
  "log": [
   {
@@ -331,18 +332,25 @@
    "t": "Опрос: Сколько вы готовы платить за игру?",
    "u": "",
    "k": "poll"
+  },
+  {
+   "d": "2026-12-22",
+   "ts": "2026-12-22T17:23:09.738869+03:00",
+   "t": "Чинить старые консоли прямо в телефоне? Дайте две!",
+   "u": "https://stopgame.ru/newsdata/73972/sostoyalsya_reliz_mobilnyh_versiy_restory",
+   "k": "news"
   }
  ],
- "count": 42,
+ "count": 43,
  "meta": {
   "fail": "2026-11-22T16:57:02.440978+03:00",
   "report": "2026-12-20",
-  "qday": "2026-12-21",
+  "qday": "2026-12-22",
   "dead": [
    "gemini-2.5-flash"
   ],
-  "calls": 9,
-  "alive": "2026-12-22 02",
+  "calls": 2,
+  "alive": "2026-12-22 17",
   "silence": "2026-12-16T05:29:00.672018+03:00"
  }
 }
