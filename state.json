@@ -37,7 +37,8 @@
   "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
   "steam:1144200",
   "https://stopgame.ru/newsdata/73972/sostoyalsya_reliz_mobilnyh_versiy_restory",
-  "free:3346"
+  "free:3346",
+  "steam:5695160"
  ],
  "log": [
   {
@@ -347,15 +348,22 @@
    "t": "Платить пять долларов или забрать бесплатно?",
    "u": "https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway",
    "k": "free"
+  },
+  {
+   "d": "2026-12-23",
+   "ts": "2026-12-23T17:28:23.262031+03:00",
+   "t": "Готовы к самому «потному» релизу 2026 года?",
+   "u": "https://store.steampowered.com/app/5695160",
+   "k": "gem"
   }
  ],
- "count": 44,
+ "count": 45,
  "meta": {
   "fail": "2026-11-22T16:57:02.440978+03:00",
   "report": "2026-12-20",
   "qday": "2026-12-23",
   "dead": [],
-  "calls": 2,
+  "calls": 4,
   "alive": "2026-12-23 17",
   "silence": "2026-12-16T05:29:00.672018+03:00"
  }
