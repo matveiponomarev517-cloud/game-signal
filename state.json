@@ -38,7 +38,8 @@
   "steam:1144200",
   "https://stopgame.ru/newsdata/73972/sostoyalsya_reliz_mobilnyh_versiy_restory",
   "free:3346",
-  "steam:5695160"
+  "steam:5695160",
+  "steam:5736650"
  ],
  "log": [
   {
@@ -355,16 +356,23 @@
    "t": "Готовы к самому «потному» релизу 2026 года?",
    "u": "https://store.steampowered.com/app/5695160",
    "k": "gem"
+  },
+  {
+   "d": "2026-12-24",
+   "ts": "2026-12-24T17:07:37.220102+03:00",
+   "t": "Burning Boat",
+   "u": "https://store.steampowered.com/app/5736650",
+   "k": "gem"
   }
  ],
- "count": 45,
+ "count": 46,
  "meta": {
   "fail": "2026-11-22T16:57:02.440978+03:00",
   "report": "2026-12-20",
-  "qday": "2026-12-23",
+  "qday": "2026-12-24",
   "dead": [],
-  "calls": 4,
-  "alive": "2026-12-23 23",
+  "calls": 3,
+  "alive": "2026-12-24 17",
   "silence": "2026-12-16T05:29:00.672018+03:00"
  }
 }
