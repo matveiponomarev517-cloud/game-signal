@@ -39,7 +39,8 @@
   "https://stopgame.ru/newsdata/73972/sostoyalsya_reliz_mobilnyh_versiy_restory",
   "free:3346",
   "steam:5695160",
-  "steam:5736650"
+  "steam:5736650",
+  "steam:284160"
  ],
  "log": [
   {
@@ -363,15 +364,22 @@
    "t": "Burning Boat",
    "u": "https://store.steampowered.com/app/5736650",
    "k": "gem"
+  },
+  {
+   "d": "2026-12-24",
+   "ts": "2026-12-24T17:31:53.444163+03:00",
+   "t": "Девять лет в раннем доступе, а симулятор всё ещё держит планку",
+   "u": "https://store.steampowered.com/app/284160",
+   "k": "gem"
   }
  ],
- "count": 46,
+ "count": 47,
  "meta": {
   "fail": "2026-11-22T16:57:02.440978+03:00",
   "report": "2026-12-20",
   "qday": "2026-12-24",
   "dead": [],
-  "calls": 3,
+  "calls": 8,
   "alive": "2026-12-24 17",
   "silence": "2026-12-16T05:29:00.672018+03:00"
  }
