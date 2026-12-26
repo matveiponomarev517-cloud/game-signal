@@ -42,7 +42,8 @@
   "steam:5736650",
   "steam:284160",
   "steam:1245620",
-  "steam:4356870"
+  "steam:4356870",
+  "free:3595"
  ],
  "log": [
   {
@@ -394,16 +395,23 @@
    "t": "ENTER NETAI",
    "u": "https://store.steampowered.com/app/4356870",
    "k": "gem"
+  },
+  {
+   "d": "2026-12-26",
+   "ts": "2026-12-26T21:29:53.282467+03:00",
+   "t": "Бесплатно: The Lost Painter (itchio) Giveaway",
+   "u": "https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway",
+   "k": "free"
   }
  ],
- "count": 50,
+ "count": 51,
  "meta": {
   "fail": "2026-11-22T16:57:02.440978+03:00",
   "report": "2026-12-20",
   "qday": "2026-12-26",
   "dead": [],
-  "calls": 6,
-  "alive": "2026-12-26 16",
+  "calls": 9,
+  "alive": "2026-12-26 21",
   "silence": "2026-12-16T05:29:00.672018+03:00"
  }
 }
