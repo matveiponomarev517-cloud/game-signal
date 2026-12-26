@@ -43,7 +43,8 @@
   "steam:284160",
   "steam:1245620",
   "steam:4356870",
-  "free:3595"
+  "free:3595",
+  "steam:4740410"
  ],
  "log": [
   {
@@ -402,15 +403,22 @@
    "t": "Бесплатно: The Lost Painter (itchio) Giveaway",
    "u": "https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway",
    "k": "free"
+  },
+  {
+   "d": "2026-12-26",
+   "ts": "2026-12-26T21:58:19.127589+03:00",
+   "t": "A Game About Clicking A Rock",
+   "u": "https://store.steampowered.com/app/4740410",
+   "k": "gem"
   }
  ],
- "count": 51,
+ "count": 52,
  "meta": {
   "fail": "2026-11-22T16:57:02.440978+03:00",
   "report": "2026-12-20",
   "qday": "2026-12-26",
   "dead": [],
-  "calls": 9,
+  "calls": 12,
   "alive": "2026-12-26 21",
   "silence": "2026-12-16T05:29:00.672018+03:00"
  }
