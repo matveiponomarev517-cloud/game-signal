@@ -426,12 +426,19 @@
    "t": "Морган Парк из PC Gamer поделился своим топом шутеров года.",
    "u": "https://www.pcgamer.com/games/pc-gamer-fps-expert-morgan-parks-top-10-games-of-the-year/",
    "k": "news"
+  },
+  {
+   "d": "2026-12-27",
+   "ts": "2026-12-27T21:57:36.487184+03:00",
+   "t": "Игровая неделя: от боли в Helldivers 2 до безумных кликеров и ретро-ремонта",
+   "u": "",
+   "k": "longread"
   }
  ],
- "count": 54,
+ "count": 55,
  "meta": {
   "fail": "2026-11-22T16:57:02.440978+03:00",
-  "report": "2026-12-20",
+  "report": "2026-12-27",
   "qday": "2026-12-27",
   "dead": [
    "gemini-2.5-flash",
@@ -441,8 +448,8 @@
    "gemini-3.7-flash",
    "gemini-3.8-flash"
   ],
-  "calls": 5,
-  "alive": "2026-12-27 17",
+  "calls": 6,
+  "alive": "2026-12-27 21",
   "silence": "2026-12-16T05:29:00.672018+03:00"
  }
 }
