@@ -44,7 +44,8 @@
   "steam:1245620",
   "steam:4356870",
   "free:3595",
-  "steam:4740410"
+  "steam:4740410",
+  "steam:5023050"
  ],
  "log": [
   {
@@ -410,16 +411,23 @@
    "t": "A Game About Clicking A Rock",
    "u": "https://store.steampowered.com/app/4740410",
    "k": "gem"
+  },
+  {
+   "d": "2026-12-27",
+   "ts": "2026-12-27T16:39:43.337582+03:00",
+   "t": "SUMMIT",
+   "u": "https://store.steampowered.com/app/5023050",
+   "k": "gem"
   }
  ],
- "count": 52,
+ "count": 53,
  "meta": {
   "fail": "2026-11-22T16:57:02.440978+03:00",
   "report": "2026-12-20",
-  "qday": "2026-12-26",
+  "qday": "2026-12-27",
   "dead": [],
-  "calls": 12,
-  "alive": "2026-12-27 01",
+  "calls": 3,
+  "alive": "2026-12-27 16",
   "silence": "2026-12-16T05:29:00.672018+03:00"
  }
 }
