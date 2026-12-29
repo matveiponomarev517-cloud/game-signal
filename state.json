@@ -47,7 +47,8 @@
   "steam:4740410",
   "steam:5023050",
   "https://www.pcgamer.com/games/pc-gamer-fps-expert-morgan-parks-top-10-games-of-the-year/",
-  "https://www.pcgamer.com/hardware/gaming-mice/it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-heart-is-with-the-logitech-g-pro-x2-superstrike-and-its-revolutionary-analog-click-tech/"
+  "https://www.pcgamer.com/hardware/gaming-mice/it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-heart-is-with-the-logitech-g-pro-x2-superstrike-and-its-revolutionary-analog-click-tech/",
+  "free:3861"
  ],
  "log": [
   {
@@ -448,23 +449,23 @@
    "t": "Мышиный восторг или просто хорошая реклама?",
    "u": "https://www.pcgamer.com/hardware/gaming-mice/it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-heart-is-with-the-logitech-g-pro-x2-superstrike-and-its-revolutionary-analog-click-tech/",
    "k": "news"
+  },
+  {
+   "d": "2026-12-29",
+   "ts": "2026-12-29T18:15:28.117589+03:00",
+   "t": "Бесплатно: Rulebound (itch.io) Giveaway",
+   "u": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway",
+   "k": "free"
   }
  ],
- "count": 57,
+ "count": 58,
  "meta": {
   "fail": "2026-11-22T16:57:02.440978+03:00",
   "report": "2026-12-27",
-  "qday": "2026-12-28",
-  "dead": [
-   "gemini-2.5-flash",
-   "gemini-3.5-flash",
-   "gemini-3.5-flash-lite",
-   "gemini-3.6-flash",
-   "gemini-3.7-flash",
-   "gemini-3.8-flash"
-  ],
+  "qday": "2026-12-29",
+  "dead": [],
   "calls": 3,
-  "alive": "2026-12-29 04",
+  "alive": "2026-12-29 18",
   "silence": "2026-12-16T05:29:00.672018+03:00"
  }
 }
