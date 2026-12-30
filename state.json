@@ -48,7 +48,8 @@
   "steam:5023050",
   "https://www.pcgamer.com/games/pc-gamer-fps-expert-morgan-parks-top-10-games-of-the-year/",
   "https://www.pcgamer.com/hardware/gaming-mice/it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-heart-is-with-the-logitech-g-pro-x2-superstrike-and-its-revolutionary-analog-click-tech/",
-  "free:3861"
+  "free:3861",
+  "steam:1086940"
  ],
  "log": [
   {
@@ -456,16 +457,23 @@
    "t": "Бесплатно: Rulebound (itch.io) Giveaway",
    "u": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway",
    "k": "free"
+  },
+  {
+   "d": "2026-12-30",
+   "ts": "2026-12-30T17:33:51.928612+03:00",
+   "t": "Larian снизила ценник на Baldur's Gate 3",
+   "u": "https://store.steampowered.com/app/1086940",
+   "k": "gem"
   }
  ],
- "count": 58,
+ "count": 59,
  "meta": {
   "fail": "2026-11-22T16:57:02.440978+03:00",
   "report": "2026-12-27",
-  "qday": "2026-12-29",
+  "qday": "2026-12-30",
   "dead": [],
   "calls": 3,
-  "alive": "2026-12-30 00",
+  "alive": "2026-12-30 17",
   "silence": "2026-12-16T05:29:00.672018+03:00"
  }
 }
