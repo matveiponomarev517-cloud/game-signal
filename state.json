@@ -50,7 +50,8 @@
   "https://www.pcgamer.com/hardware/gaming-mice/it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-heart-is-with-the-logitech-g-pro-x2-superstrike-and-its-revolutionary-analog-click-tech/",
   "free:3861",
   "steam:1086940",
-  "steam:4338990"
+  "steam:4338990",
+  "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/"
  ],
  "log": [
   {
@@ -472,16 +473,30 @@
    "t": "Cthulhu: The Cosmic Abyss – Eldritch Soundtrack",
    "u": "https://store.steampowered.com/app/4338990",
    "k": "gem"
+  },
+  {
+   "d": "2027-01-01",
+   "ts": "2027-01-01T18:09:42.266397+03:00",
+   "t": "Стелс-проект Уоррена Спектора стал открытым исходным кодом.",
+   "u": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
+   "k": "news"
   }
  ],
- "count": 60,
+ "count": 61,
  "meta": {
   "fail": "2026-11-22T16:57:02.440978+03:00",
   "report": "2026-12-27",
-  "qday": "2026-12-31",
-  "dead": [],
-  "calls": 3,
-  "alive": "2027-01-01 00",
+  "qday": "2027-01-01",
+  "dead": [
+   "gemini-2.5-flash",
+   "gemini-3.5-flash",
+   "gemini-3.5-flash-lite",
+   "gemini-3.6-flash",
+   "gemini-3.7-flash",
+   "gemini-3.8-flash"
+  ],
+  "calls": 2,
+  "alive": "2027-01-01 18",
   "silence": "2026-12-16T05:29:00.672018+03:00"
  }
 }
