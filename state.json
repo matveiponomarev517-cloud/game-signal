@@ -51,7 +51,8 @@
   "free:3861",
   "steam:1086940",
   "steam:4338990",
-  "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/"
+  "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
+  "steam:3121430"
  ],
  "log": [
   {
@@ -480,23 +481,25 @@
    "t": "Стелс-проект Уоррена Спектора стал открытым исходным кодом.",
    "u": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
    "k": "news"
+  },
+  {
+   "d": "2027-01-02",
+   "ts": "2027-01-02T16:55:16.008276+03:00",
+   "t": "Оккультный башенной защиты безумие ворвалось в Steam",
+   "u": "https://store.steampowered.com/app/3121430",
+   "k": "longread"
   }
  ],
- "count": 61,
+ "count": 62,
  "meta": {
   "fail": "2026-11-22T16:57:02.440978+03:00",
   "report": "2026-12-27",
-  "qday": "2027-01-01",
+  "qday": "2027-01-02",
   "dead": [
-   "gemini-2.5-flash",
-   "gemini-3.5-flash",
-   "gemini-3.5-flash-lite",
-   "gemini-3.6-flash",
-   "gemini-3.7-flash",
-   "gemini-3.8-flash"
+   "gemini-2.5-flash"
   ],
-  "calls": 2,
-  "alive": "2027-01-02 00",
+  "calls": 1,
+  "alive": "2027-01-02 16",
   "silence": "2026-12-16T05:29:00.672018+03:00"
  }
 }
